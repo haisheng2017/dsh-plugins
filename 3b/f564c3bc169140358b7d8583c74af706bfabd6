@@ -1,0 +1,23 @@
+packages/dsh-cursor/LICENSES/oh-my-pi.txt
+  s_762f6c66ae2d37::t_46b0af094646e9 1-23
+packages/dsh-cursor/NOTICE.md
+  s_762f6c66ae2d37::t_605ee43eb05b38 1-19
+packages/dsh-cursor/src/host/config.js
+  s_762f6c66ae2d37::t_39273122c54270 1-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "3bf564c3bc169140358b7d8583c74af706bfabd6",
+  "prompts": {},
+  "sessions": {
+    "s_762f6c66ae2d37": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "775d3e63-9842-4943-a376-f67550383570",
+        "model": "antchat/DeepSeek-V4.1-Flash-1214"
+      },
+      "human_author": "haisheng2017 <30643415+haisheng2017@users.noreply.github.com>"
+    }
+  }
+}
