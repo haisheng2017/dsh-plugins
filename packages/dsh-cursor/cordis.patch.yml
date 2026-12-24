@@ -1,0 +1,3 @@
+- insert:
+    - id: cursor
+      name: '@haisheng2017/dsh-cursor'

@@ -1,0 +1,67 @@
+{
+  "name": "@haisheng2017/dsh-cursor",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Use Cursor subscription models from DeepSeek Harness through Cursor's agent protocol, with a left-sidebar panel, image-capable model input, and flattened parameter variants.",
+  "license": "MIT",
+  "author": "haisheng2017",
+  "homepage": "https://github.com/haisheng2017/dsh-plugins/tree/main/packages/dsh-cursor#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/haisheng2017/dsh-plugins.git",
+    "directory": "packages/dsh-cursor"
+  },
+  "bugs": {
+    "url": "https://github.com/haisheng2017/dsh-plugins/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "cursor"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "src",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "LICENSE",
+    "LICENSES",
+    "NOTICE.md",
+    "README.md",
+    "build.mjs"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@bufbuild/protobuf": "^2.17.0"
+  }
+}

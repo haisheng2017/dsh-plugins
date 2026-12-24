@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Cursor subscription",
+    "description": "Adds a “Cursor” entry to the left sidebar and registers the `cursor` model provider, which uses the subscription login cursor-agent stores on this machine. The panel shows login status, credential source, token expiry, account usage, and the account’s models; it can set the default for new sessions and run a short test through the provider. Requests speak Cursor’s private agent protocol directly instead of running cursor-agent to send prompts. Cursor’s built-in tools are disabled; DeepSeek Harness tools are advertised to Cursor as MCP tools and executed by the harness, so tool calls follow Harness permissions. Image input follows each Cursor model’s reported capability; file attachments are passed as deterministic read-only handles. Cursor’s non-reasoning model parameters are exposed as separate flat model entries (for example Grok 4.7 · Fast · 256K); reasoning effort remains DSH’s native Effort selection. Credentials remain in the local keychain or ~/.cursor/auth.json and are sent only to Cursor. Requests use the Cursor subscription and its usage limits. Turning the plugin off removes the sidebar entry, the provider, and its Host RPC channel."
+  }
+}

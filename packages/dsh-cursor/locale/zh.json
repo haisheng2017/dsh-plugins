@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Cursor 订阅",
+    "description": "在左侧边栏添加“Cursor”入口，并注册 `cursor` 模型 provider，使用 cursor-agent 保存在本机的订阅登录。面板展示登录状态、凭据来源、令牌到期时间、账号用量和账号可用模型，可设置新会话的默认模型，并通过该 provider 发送短测试。请求直接使用 Cursor 的私有 agent 协议，不会运行 cursor-agent 来发送 prompt。Cursor 内置工具已禁用；DeepSeek Harness 的工具以 MCP 工具提供给 Cursor，由 Harness 执行，因此工具调用仍遵循 Harness 权限。图片输入遵循各 Cursor 模型声明的能力；文件附件以确定性的只读文件句柄传递。Cursor 的非思考参数会展开为独立的平铺模型（例如 Grok 4.7 · Fast · 256K）；思考等级仍由 DSH 原生的“推理等级”控制。凭据保存在本机钥匙串或 ~/.cursor/auth.json，只发送给 Cursor。请求消耗 Cursor 订阅额度并受其用量限制。关闭插件会移除侧边栏入口、provider 和 Host RPC。"
+  }
+}
