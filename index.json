@@ -1,0 +1,46 @@
+{
+  "format": 1,
+  "title": {
+    "en": "haisheng2017 DSH plugins",
+    "zh": "haisheng2017 DSH 插件"
+  },
+  "description": {
+    "en": "DeepSeek Harness plugins maintained in the haisheng2017/dsh-plugins monorepo.",
+    "zh": "在 haisheng2017/dsh-plugins monorepo 中维护的 DeepSeek Harness 插件。"
+  },
+  "plugins": [
+    {
+      "name": "@haisheng2017/dsh-cursor",
+      "title": {
+        "en": "Cursor Subscription",
+        "zh": "Cursor 订阅"
+      },
+      "description": {
+        "en": "Registers Cursor subscription models as a DeepSeek Harness provider, with a sidebar panel, account usage, and flattened Fast/Context model variants.",
+        "zh": "将 Cursor 订阅模型注册为 DeepSeek Harness provider，并提供侧边栏面板、账号用量与平铺的 Fast/Context 模型。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzYiIGhlaWdodD0iMzYiIHZpZXdCb3g9IjAgMCAzNiAzNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtMi40IDApIj4KICAgIDxwYXRoIGQ9Ik05LjUgOC44TDI1LjQgMTcuMUwxOC44IDE5LjNMMTYuMiAyNS44TDkuNSA4LjhaIiBmaWxsPSIjNEY3RkU2IiBmaWxsLW9wYWNpdHk9IjAuMTYiIHN0cm9rZT0iIzRGN0ZFNiIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICAgIDxwYXRoIGQ9Ik0xNy4yIDE5LjlMMjUuMSAyNy44IiBzdHJva2U9IiM0RjdGRTYiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICAgIDxwYXRoIGQ9Ik0yNy4xIDguMUwyOC4xIDExLjRMMzEuNCAxMi40TDI4LjEgMTMuNEwyNy4xIDE2LjdMMjYuMSAxMy40TDIyLjggMTIuNEwyNi4xIDExLjRMMjcuMSA4LjFaIiBmaWxsPSIjMkU5QjdBIi8+CiAgPC9nPgo8L3N2Zz4K",
+      "author": "haisheng2017",
+      "homepage": "https://github.com/haisheng2017/dsh-plugins/tree/main/packages/dsh-cursor#readme",
+      "repository": {
+        "url": "https://github.com/haisheng2017/dsh-plugins",
+        "directory": "packages/dsh-cursor"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1798099732,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/haisheng2017/dsh-plugins",
+            "commit": "3bf564c3bc169140358b7d8583c74af706bfabd6",
+            "path": "packages/dsh-cursor"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.1"
+          }
+        }
+      ]
+    }
+  ]
+}
