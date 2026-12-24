@@ -10,6 +10,7 @@ is not itself a plugin bundle.
 | Package | Directory | Description |
 | --- | --- | --- |
 | `@haisheng2017/dsh-cursor` | [`packages/dsh-cursor`](packages/dsh-cursor) | Cursor subscription models in DeepSeek Harness: provider, sidebar panel, account usage, and flattened Fast/Context model variants. |
+| `@haisheng2017/dsh-ashare-index` | [`packages/dsh-ashare-index`](packages/dsh-ashare-index) | A-share broad-based index panel (CSI 300, STAR 50, ChiNext): sidebar entry and main panel with aggregated turnover, total shares, and average price. |
 
 ## Install
 

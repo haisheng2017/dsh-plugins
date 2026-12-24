@@ -1,0 +1,68 @@
+{
+  "name": "@haisheng2017/dsh-ashare-index",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A-share broad-based index panel (CSI 300, STAR 50, ChiNext) as a DeepSeek Harness sidebar entry and main panel.",
+  "license": "MIT",
+  "author": "haisheng2017",
+  "homepage": "https://github.com/haisheng2017/dsh-plugins/tree/main/packages/dsh-ashare-index#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/haisheng2017/dsh-plugins.git",
+    "directory": "packages/dsh-ashare-index"
+  },
+  "bugs": {
+    "url": "https://github.com/haisheng2017/dsh-plugins/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "a-shares",
+    "etf",
+    "index"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "src",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "LICENSE",
+    "README.md",
+    "build.mjs",
+    "tools"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@deepseek-ai/schemastery": "3.20.0"
+  }
+}
