@@ -1,0 +1,14 @@
+index.json
+  h_6ffd0766eaaa49 1-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "b20ec6f00706953f13a7f868c88ef42c9560f9e8",
+  "prompts": {},
+  "humans": {
+    "h_6ffd0766eaaa49": {
+      "author": "haisheng2017 <30643415+haisheng2017@users.noreply.github.com>"
+    }
+  }
+}
