@@ -1,0 +1,19 @@
+index.json
+  s_89c985e110a912::t_4ff9c50ea0bb52 44-76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "ca57500dc8f6bd07c1f0bba21abb279cb3c363d9",
+  "prompts": {},
+  "sessions": {
+    "s_89c985e110a912": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "f394d95a-c10b-4aee-8b35-b42c87cc0b96",
+        "model": "antchat/DeepSeek-V4.1-Flash-1214"
+      },
+      "human_author": "haisheng2017 <30643415+haisheng2017@users.noreply.github.com>"
+    }
+  }
+}
